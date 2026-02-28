@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HW_14_bootstap</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <nav
+          class="navbar navbar-dark bg-dark"
+          aria-label="Dark offcanvas navbar"
+        >
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#">Dark offcanvas navbar</a>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#offcanvasNavbarDark"
+              aria-controls="offcanvasNavbarDark"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div
+              class="offcanvas offcanvas-end text-bg-dark"
+              tabindex="-1"
+              id="offcanvasNavbarDark"
+              aria-labelledby="offcanvasNavbarDarkLabel"
+            >
+              <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasNavbarDarkLabel">
+                  Offcanvas
+                </h5>
+                <button
+                  type="button"
+                  class="btn-close btn-close-white"
+                  data-bs-dismiss="offcanvas"
+                  aria-label="Close"
+                ></button>
+              </div>
+              <div class="offcanvas-body">
+                <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#"
+                      >Home</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Link</a>
+                  </li>
+                  <li class="nav-item dropdown">
+                    <a
+                      class="nav-link dropdown-toggle"
+                      href="#"
+                      role="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      Dropdown
+                    </a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li>
+                        <a class="dropdown-item" href="#">Another action</a>
+                      </li>
+                      <li><hr class="dropdown-divider" /></li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          >Something else here</a
+                        >
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+                <form class="d-flex mt-3" role="search">
+                  <input
+                    class="form-control me-2"
+                    type="search"
+                    placeholder="Search"
+                    aria-label="Search"
+                  />
+                  <button class="btn btn-outline-success" type="submit">
+                    Search
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </header>
+    </div>
+    <main>
+      <div class="container">
+        <div class="row">
+          <div class="col">
+            <div
+              id="carouselExampleRide"
+              class="carousel slide"
+              data-bs-ride="true"
+            >
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img src="/img/ai_1.jpg" class="d-block w-100" alt="..." />
+                </div>
+                <div class="carousel-item">
+                  <img src="/img/ai_2.jpg" class="d-block w-100" alt="..." />
+                </div>
+                <div class="carousel-item">
+                  <img src="/img/ai_3.jpg" class="d-block w-100" alt="..." />
+                </div>
+                <div class="carousel-item">
+                  <img src="/img/ai_4.jpg" class="d-block w-100" alt="..." />
+                </div>
+              </div>
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carouselExampleRide"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#carouselExampleRide"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+          <div class="col-6" lang="ru">
+            <h1>
+              Генеративный ИИ способен вызвать всплеск творчества и
+              производительности, но ставит перед человечеством важные вопросы
+            </h1>
+            <div class="accordion" id="accordionExample">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseOne"
+                    aria-expanded="true"
+                    aria-controls="collapseOne"
+                  >
+                    История
+                  </button>
+                </h2>
+                <div
+                  id="collapseOne"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      <span lang="en">Listen with Speechify</span> Вообразите
+                      себе мир, в котором машины — это художники, авторы или
+                      даже экономисты, создающие информационные продукты,
+                      которые имитируют человеческий интеллект. Пионер в области
+                      информатики Алан Тьюринг впервые предположил возможность
+                      достижения машинами такого уровня мастерства в статье 1950
+                      года. Благодаря ChatGPT и другим так называемым
+                      «инструментам генеративного искусственного интеллекта»
+                      предсказанная им «игра в имитацию» теперь стала
+                      реальностью. Создается впечатление, что мы попали во
+                      вселенную, некогда существовавшую только в научной
+                      фантастике. Но что же такое генеративный ИИ?
+                    </p>
+                    <p>
+                      Генеративный ИИ представляет собой самое впечатляющее
+                      достижение в технологиях машинного обучения на сегодняшний
+                      день. Он знаменует собой значительный скачок в способности
+                      ИИ понимать сложные структуры данных и взаимодействовать с
+                      ними и способен вызвать всплеск творчества и
+                      производительности. Однако он также поднимает важные для
+                      человечества вопросы. Ключевые этапы инноваций определили
+                      путь к его нынешнему уровню развития.
+                    </p>
+                    <p>
+                      В 1960-х годах программа под названием ELIZA поразила
+                      ученых своей способностью воспроизводить реакции, подобные
+                      человеческим. Она была простой и управлялась по
+                      установленным правилам, но она стала предшественницей
+                      известных нам теперь чат-ботов. Спустя два десятилетия
+                      появились искусственные нейронные сети. Эти сети,
+                      созданные по аналогии с человеческим мозгом, дали машинам
+                      новые навыки, такие как понимание нюансов языка и
+                      распознавание изображений. Однако ограниченность набора
+                      данных для обучения и недостаточность вычислительных
+                      мощностей сдерживали реальный прогресс. Примечательно, что
+                      эти два ресурса продолжали ежегодно увеличиваться вдвое,
+                      подготавливая почву для третьей волны ИИ в 2000-х годах:
+                      глубокого обучения.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo"
+                    aria-expanded="false"
+                    aria-controls="collapseTwo"
+                  >
+                    Глубокое обучение
+                  </button>
+                </h2>
+                <div
+                  id="collapseTwo"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      Благодаря таким инновациям, как Google Translate, цифровым
+                      помощникам, таким как Alexa и Siri, а также появлению
+                      беспилотных автомобилей, машины начали понимать мир и
+                      взаимодействовать с ним. Тем не менее, несмотря на весь
+                      этот прогресс, полная картина пока не складывалась. Машины
+                      могли помогать и предсказывать, но они не могли
+                      по-настоящему понимать тонкости человеческого общения, и у
+                      них плохо получалось создавать информационные продукты
+                      подобно человеку.
+                    </p>
+                    <p>
+                      Затем, в 2014 году, генеративно-состязательные сети (GAN)
+                      задействовали способности двух конкурирующих нейронных
+                      сетей, чтобы непрерывно оттачивать навыки друг друга.
+                      «Генератор» создавал имитационные данные, тексты или
+                      изображения, в то время как «дискриминатор» пытался
+                      отличить реальный информационный продукт от
+                      сымитированного. Эта конкуренция двух сетей произвела
+                      революцию в том, как ИИ понимает и воспроизводит сложные
+                      структуры. Картина окончательно сложилась в 2017 году с
+                      выходом новаторской статьи «Все, что вам нужно, —
+                      внимание». При обучении ИИ обращать внимание на значимые
+                      части вводных данных вдруг создалось впечатление, что
+                      машина начала понимать их суть. Этот генеративный ИИ
+                      создавал информационные продукты, пугающе похожие на
+                      создаваемые людьми, по крайней мере, в лабораториях.
+                    </p>
+                    <p>
+                      Вместе GAN и механизмы внимания, поддерживаемые постоянно
+                      растущими объемом информации и вычислительной мощностью,
+                      создали основу для ChatGPT — самого удивительного чат-бота
+                      в истории. Он был запущен компанией OpenAI в ноябре 2022
+                      года, а вскоре и другие крупные технологические фирмы
+                      представили собственных чат-ботов на основе генеративного
+                      ИИ.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree"
+                    aria-expanded="false"
+                    aria-controls="collapseThree"
+                  >
+                    Экономика и финансы
+                  </button>
+                </h2>
+                <div
+                  id="collapseThree"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      Разумеется, ИИ не является новой концепцией в экономике и
+                      финансах. Традиционные формы ИИ (расширенная аналитика,
+                      машинное обучение, прогнозное глубокое обучение) уже давно
+                      используются для обработки числовой информации, оценки
+                      рыночных тенденций и адаптации финансовых продуктов. Что
+                      отличает генеративный ИИ, так это его способность более
+                      глубоко анализировать и более творчески интерпретировать
+                      сложные данные. Анализируя сложные взаимосвязи между
+                      экономическими показателями или финансовыми переменными,
+                      он выдает не только прогнозы, но и альтернативные
+                      сценарии, показательные диаграммы и даже фрагменты кода,
+                      которые могут значительно изменить работу отрасли.
+                    </p>
+                    <p>
+                      Переход от традиционного к генеративному ИИ открыл новую
+                      эру возможностей как в государственной, так и в частной
+                      сферах. Органы государственного управления начинают
+                      использовать эти более интеллектуальные инструменты для
+                      улучшения обслуживания граждан и преодоления нехватки
+                      рабочей силы. Центральные банки обращают на него внимание,
+                      видя в генеративном ИИ высокий потенциал к анализу
+                      огромных объемов банковских данных для уточнения
+                      экономических прогнозов и повышения эффективности
+                      мониторинга рисков, включая мошенничество.
+                    </p>
+                    <p>
+                      Инвестиционные компании обращаются к генеративному ИИ для
+                      обнаружения незначительных изменений в ценах акций и
+                      настроениях участников рынка, опираясь на больший массив
+                      знаний, чтобы предлагать более творческие варианты,
+                      создавая возможности для потенциально более прибыльных
+                      инвестиционных стратегий. Между тем, страховые компании
+                      изучают возможности генеративных моделей в создании
+                      персонализированных полисов, которые более точно
+                      соответствуют индивидуальным потребностям и предпочтениям.
+                    </p>
+                    <p>
+                      Генеративный ИИ развивается с головокружительной
+                      скоростью, расширяя границы возможностей ИИ в экономике и
+                      финансах и предлагая новые решения старых проблем.
+                      Некоторые люди настроены скептически. Они говорят, что,
+                      подобно стохастическому попугаю, ИИ может создавать
+                      бессмысленные и ложные факты, явление, называемое
+                      «галлюцинациями», и он на самом деле не понимает значения
+                      этих слов. Они отмечают, что знания ChatGPT ограничены
+                      последней датой обучения. Возможно. Однако как долго эти
+                      аргументы будут оставаться актуальными, учитывая
+                      умопомрачительные темпы инноваций?
+                    </p>
+                    <p>
+                      Тем не менее, первоначальный ажиотаж вокруг генеративного
+                      ИИ уступил место растущим и искренним опасениям.
+                      Традиционные проблемы, связанные с ИИ, такие как усиление
+                      существующих предубеждений в данных для обучения или
+                      отсутствие прозрачности решений, вновь обрели
+                      актуальность. Возникли и новые опасения.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseFour"
+                    aria-expanded="false"
+                    aria-controls="collapseFour"
+                  >
+                    ИИ в качестве оружия
+                  </button>
+                </h2>
+                <div
+                  id="collapseFour"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      Одним из рисков, вызывающих особую тревогу, является
+                      примечательная способность генеративного ИИ рассказывать
+                      истории, которые тесно переплетаются с ранее
+                      существовавшими убеждениями и точками зрения людей,
+                      потенциально усиливая эхо-камеры и идеологические бункеры.
+                      Злоумышленники могут использовать эту способность не
+                      только с помощью письменного слова: в марте 2022 года было
+                      опубликовано видео, сгенерированное искусственным
+                      интеллектом, на котором якобы показано, как президент
+                      Украины Владимир Зеленский сдается российским войскам.
+                      Такие инциденты демонстрируют, как генеративный ИИ может
+                      быть использован в качестве оружия для манипулирования
+                      политикой, рынками и общественным мнением.
+                    </p>
+                    <p>
+                      Будь то сфабрикованная история, сфальсифицированное
+                      изображение или синтезированное видео, творения
+                      генеративного ИИ могут быть настолько убедительными, что
+                      создают ложное ощущение реальности. Это может привести к
+                      распространению дезинформации, разжиганию паники и даже
+                      дестабилизации экономических или финансовых систем с
+                      беспрецедентной эффективностью и интенсивностью. Это не
+                      всегда может быть умышленным: машины могут непреднамеренно
+                      распространять дезинформацию в результате галлюцинаций.
+                    </p>
+                    <p>
+                      Угроза, исходящая от ИИ, не ограничивается манипуляциями.
+                      Ликвидация рабочих мест является еще одной проблемой,
+                      поскольку генеративный ИИ продолжает развиваться, что
+                      потенциально приводит к автоматизации задач, которые ранее
+                      выполнялись людьми, приводя к потере множества рабочих
+                      мест и требуя стратегий трудоустройства и переподготовки.
+                    </p>
+                    <p>
+                      Ранее в этом году ведущие эксперты по ИИ, включая
+                      создателя ChatGPT, подписали письмо, предупреждающее, что
+                      «снижение риска уничтожения искусственным интеллектом
+                      должно стать глобальной приоритетной задачей наряду с
+                      другими рисками общественного масштаба, такими как
+                      пандемии и ядерная война». Они повторяли опасения,
+                      высказанные десятилетия назад Тьюрингом, который
+                      предупреждал, что «существует опасность того, что машины в
+                      конечном итоге возьмут под контроль нашу жизнь».
+                    </p>
+                    <p>
+                      Мы стоим на перекрестке технологий и этики. Генеративный
+                      ИИ с его огромными перспективами и глубокими
+                      экзистенциальными вопросами уже нельзя повернуть вспять.
+                      Используя его преобразующую силу, нам крайне важно помнить
+                      не теряющий актуальности совет Тьюринга. Генеративный ИИ —
+                      это монументальный сдвиг, который требует неусыпного
+                      надзора, новой нормативно-правовой базы и непоколебимой
+                      приверженности этическим, прозрачным, поддающимся контролю
+                      инновациям, которые сочетаются с общечеловеческими
+                      ценностями.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="form-floating mb-3">
+              <input
+                type="email"
+                class="form-control"
+                id="floatingInput"
+                placeholder="name@example.com"
+              />
+              <label for="floatingInput">Email address</label>
+            </div>
+            <div class="form-floating">
+              <input
+                type="password"
+                class="form-control"
+                id="floatingPassword"
+                placeholder="Password"
+              />
+              <label for="floatingPassword">Password</label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <div class="container">
+      <footer class="py-5">
+        <div class="row">
+          <div class="col-6 col-md-2 mb-3">
+            <h5>Section</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">Home</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary"
+                  >Features</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">Pricing</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">FAQs</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">About</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-2 mb-3">
+            <h5>Section</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">Home</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary"
+                  >Features</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">Pricing</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">FAQs</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">About</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-2 mb-3">
+            <h5>Section</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">Home</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary"
+                  >Features</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">Pricing</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">FAQs</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">About</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-5 offset-md-1 mb-3">
+            <form>
+              <h5>Subscribe to our newsletter</h5>
+              <p>Monthly digest of what's new and exciting from us.</p>
+              <div class="d-flex flex-column flex-sm-row w-100 gap-2">
+                <label for="newsletter1" class="visually-hidden"
+                  >Email address</label
+                >
+                <input
+                  id="newsletter1"
+                  type="email"
+                  class="form-control"
+                  placeholder="Email address"
+                />
+                <button class="btn btn-primary" type="button">Subscribe</button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div
+          class="d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top"
+        >
+          <p>© 2025 Company, Inc. All rights reserved.</p>
+          <ul class="list-unstyled d-flex">
+            <li class="ms-3">
+              <a class="link-body-emphasis" href="#" aria-label="Instagram"
+                ><svg class="bi" width="24" height="24">
+                  <use xlink:href="#instagram"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="ms-3">
+              <a class="link-body-emphasis" href="#" aria-label="Facebook"
+                ><svg class="bi" width="24" height="24" aria-hidden="true">
+                  <use xlink:href="#facebook"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </footer>
+    </div>
+  </body>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+  />
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"
+  ></script>
+</html>
